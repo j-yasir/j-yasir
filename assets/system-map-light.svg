@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 472" width="960" height="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How it fits together: agents design a workflow, the runtime executes it, and nodes connect it to business systems</title>
+<desc id="d">Multi-agent systems: a plain-language business requirement goes to a workflow generation agent inside an agent harness (tools, state, retries, approvals). The agent decomposes intent, retrieves knowledge, finds or generates nodes, resolves dependencies and wires data and control flow, drawing on a knowledge graph with an ontology and on memory and context. It emits workflow JSON. AI systems architecture: a compiler turns the JSON into a state machine; triggers and REST API calls start runs; the executor handles branching, loops, parallel steps and subflows, saves every step to a checkpoint store and resumes from it after failure, runs AI-generated code in a sandbox, and sits on a security layer (RBAC, credential vault, tenant isolation). Automation and integrations: the executor calls the node library (integrations, AI steps, data, control flow), which makes API calls to external business APIs, AI models and databases, for use cases such as go-to-market automations, business processes and chatbots.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6e7781"/></marker></defs>
+<rect x="16" y="16" width="276" height="440" rx="12" fill="#f9f5ff" stroke="#8250df" stroke-width="1.25" stroke-opacity="0.35"/>
+<text x="32" y="42" font-size="12" font-weight="700" text-anchor="start" fill="#8250df" letter-spacing="1.2">MULTI-AGENT SYSTEMS</text>
+<text x="32" y="61" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Agents design the workflow</text>
+<rect x="340" y="16" width="276" height="440" rx="12" fill="#f1f8ff" stroke="#0969da" stroke-width="1.25" stroke-opacity="0.35"/>
+<text x="356" y="42" font-size="12" font-weight="700" text-anchor="start" fill="#0969da" letter-spacing="1.2">AI SYSTEMS ARCHITECTURE</text>
+<text x="356" y="61" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">An n8n-style runtime executes it</text>
+<rect x="664" y="16" width="276" height="440" rx="12" fill="#f0faf3" stroke="#1a7f37" stroke-width="1.25" stroke-opacity="0.35"/>
+<text x="680" y="42" font-size="12" font-weight="700" text-anchor="start" fill="#1a7f37" letter-spacing="1.2">AUTOMATION &amp; INTEGRATIONS</text>
+<text x="680" y="61" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Nodes connect it to business systems</text>
+<rect x="64" y="80" width="180" height="28" rx="14" fill="#ffffff" stroke="#6e7781" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="154" y="99" font-size="13" font-weight="500" text-anchor="middle" fill="#1f2328">Business requirement</text>
+<path d="M 154 108 L 154 133" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="162" y="125" font-size="11.5" font-weight="400" text-anchor="start" fill="#59636e">plain language</text>
+<rect x="28" y="136" width="252" height="190" rx="12" fill="none" stroke="#8250df" stroke-width="1.25" stroke-opacity="0.55"/>
+<rect x="40" y="128" width="104" height="16" rx="4" fill="#f9f5ff" stroke="none" stroke-width="1.25"/>
+<text x="48" y="140" font-size="10.5" font-weight="700" text-anchor="start" fill="#8250df" letter-spacing="0.8">AGENT HARNESS</text>
+<text x="154" y="314" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">tools · state · retries · approvals</text>
+<rect x="40" y="152" width="228" height="140" rx="8" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
+<text x="154" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">Workflow generation agent</text>
+<circle cx="60" cy="194" r="7" fill="#8250df"/>
+<text x="60" y="197.5" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="74" y="198" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">Decompose intent</text>
+<circle cx="60" cy="214" r="7" fill="#8250df"/>
+<text x="60" y="217.5" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="74" y="218" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">Retrieve knowledge</text>
+<circle cx="60" cy="234" r="7" fill="#8250df"/>
+<text x="60" y="237.5" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="74" y="238" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">Find or generate nodes</text>
+<circle cx="60" cy="254" r="7" fill="#8250df"/>
+<text x="60" y="257.5" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="74" y="258" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">Resolve dependencies</text>
+<circle cx="60" cy="274" r="7" fill="#8250df"/>
+<text x="60" y="277.5" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="74" y="278" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">Wire data and control flow</text>
+<path d="M 32 373 L 32 423 A 58.0 7 0 0 0 148 423 L 148 373" fill="#ffffff" stroke="#8250df" stroke-width="1.25"/>
+<ellipse cx="90.0" cy="373" rx="58.0" ry="7" fill="#ffffff" stroke="#8250df" stroke-width="1.25"/>
+<text x="90.0" y="403.0" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1f2328">Knowledge graph</text>
+<text x="90.0" y="419.0" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">+ ontology</text>
+<path d="M 160 373 L 160 423 A 58.0 7 0 0 0 276 423 L 276 373" fill="#ffffff" stroke="#8250df" stroke-width="1.25"/>
+<ellipse cx="218.0" cy="373" rx="58.0" ry="7" fill="#ffffff" stroke="#8250df" stroke-width="1.25"/>
+<text x="218.0" y="403.0" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1f2328">Memory</text>
+<text x="218.0" y="419.0" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">+ context</text>
+<path d="M 90 366 L 90 329" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="96" y="352" font-size="11.5" font-weight="400" text-anchor="start" fill="#59636e">retrieves</text>
+<path d="M 218 366 L 218 329" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="224" y="352" font-size="11.5" font-weight="400" text-anchor="start" fill="#59636e">compiles</text>
+<path d="M 268 172 L 316 172 L 316 112 L 354 112" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="296.0" y="133" width="40" height="18" rx="4" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="316" y="146" font-size="10.5" font-weight="600" text-anchor="middle" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">JSON</text>
+<rect x="356" y="80" width="114" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="413.0" y="109.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1f2328">Compiler</text>
+<text x="413.0" y="127.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">JSON to graph</text>
+<rect x="486" y="80" width="114" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="543.0" y="109.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1f2328">Triggers</text>
+<text x="543.0" y="127.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">+ REST API calls</text>
+<path d="M 413 144 L 413 174" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="419" y="163" font-size="11.5" font-weight="400" text-anchor="start" fill="#59636e">state machine</text>
+<path d="M 543 144 L 543 174" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="549" y="163" font-size="11.5" font-weight="400" text-anchor="start" fill="#59636e">start runs</text>
+<rect x="356" y="176" width="244" height="100" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+<text x="478" y="200" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">Executor</text>
+<rect x="370.0" y="210" width="103.0" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="421.5" y="226" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Branching</text>
+<rect x="483.0" y="210" width="103.0" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="534.5" y="226" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Loops</text>
+<rect x="370.0" y="240" width="103.0" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="421.5" y="256" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Parallel</text>
+<rect x="483.0" y="240" width="103.0" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="534.5" y="256" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Subflows</text>
+<path d="M 396 276 L 396 314" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="390" y="299" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">save</text>
+<path d="M 436 316 L 436 279" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="442" y="299" font-size="11.5" font-weight="400" text-anchor="start" fill="#59636e">resume</text>
+<path d="M 356 323 L 356 373 A 57.0 7 0 0 0 470 373 L 470 323" fill="#ffffff" stroke="#0969da" stroke-width="1.25"/>
+<ellipse cx="413.0" cy="323" rx="57.0" ry="7" fill="#ffffff" stroke="#0969da" stroke-width="1.25"/>
+<text x="413.0" y="353.0" font-size="12.5" font-weight="600" text-anchor="middle" fill="#1f2328">Checkpoints</text>
+<text x="413.0" y="369.0" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">durable state</text>
+<path d="M 543 276 L 543 314" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="549" y="299" font-size="11.5" font-weight="400" text-anchor="start" fill="#59636e">runs code</text>
+<rect x="486" y="316" width="114" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="543.0" y="345.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1f2328">Sandbox</text>
+<text x="543.0" y="363.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">AI-generated code</text>
+<rect x="356" y="396" width="244" height="48" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="478.0" y="417.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1f2328">Security</text>
+<text x="478.0" y="435.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">RBAC · credential vault · tenant isolation</text>
+<path d="M 600 226 L 678 226" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="620.0" y="217" width="40" height="18" rx="4" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="640" y="230" font-size="10.5" font-weight="600" text-anchor="middle" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">calls</text>
+<rect x="680" y="80" width="244" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="694" y="98" font-size="10.5" font-weight="700" text-anchor="start" fill="#59636e" letter-spacing="0.8">USE CASES</text>
+<text x="694" y="117" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">Go-to-market automations</text>
+<text x="694" y="135" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">Business processes · chatbots</text>
+<rect x="680" y="176" width="244" height="100" rx="8" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="802" y="200" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">Node library</text>
+<rect x="694.0" y="210" width="103.0" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="745.5" y="226" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Integrations</text>
+<rect x="807.0" y="210" width="103.0" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="858.5" y="226" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">AI steps</text>
+<rect x="694.0" y="240" width="103.0" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="745.5" y="256" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Data</text>
+<rect x="807.0" y="240" width="103.0" height="24" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="858.5" y="256" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Control flow</text>
+<path d="M 802 276 L 802 314" fill="none" stroke="#6e7781" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="808" y="299" font-size="11.5" font-weight="400" text-anchor="start" fill="#59636e">API calls</text>
+<rect x="676" y="316" width="252" height="124" rx="10" fill="none" stroke="#6e7781" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="690" y="334" font-size="10.5" font-weight="700" text-anchor="start" fill="#59636e" letter-spacing="0.8">EXTERNAL SYSTEMS</text>
+<rect x="686" y="344" width="232" height="24" rx="5" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="696" y="360" font-size="12" font-weight="600" text-anchor="start" fill="#1f2328">Business APIs</text>
+<text x="908" y="360" font-size="11" font-weight="400" text-anchor="end" fill="#59636e">ads · email · social</text>
+<rect x="686" y="374" width="232" height="24" rx="5" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="696" y="390" font-size="12" font-weight="600" text-anchor="start" fill="#1f2328">AI models</text>
+<text x="908" y="390" font-size="11" font-weight="400" text-anchor="end" fill="#59636e">LLM · image · video</text>
+<rect x="686" y="404" width="232" height="24" rx="5" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="696" y="420" font-size="12" font-weight="600" text-anchor="start" fill="#1f2328">Databases</text>
+</svg>

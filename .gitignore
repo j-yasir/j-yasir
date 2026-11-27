@@ -1,0 +1,4 @@
+# Private source material: never publish (contains phone number and personal notes)
+*.pdf
+profile.txt
+tools/
