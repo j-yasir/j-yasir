@@ -6,7 +6,7 @@ Agentic AI · Multi-agent systems · AI systems architecture · Automation and i
 
 I architect and build AI systems end to end: the runtimes they execute on, the multi-agent systems that plan and reason inside them, and the automations that connect them to real business tools.
 
-Karachi, Pakistan · [LinkedIn](https://linkedin.com/in/yasir-jalal) · [yasir11.work@gmail.com](mailto:yasir11.work@gmail.com)
+Karachi, Pakistan · **[yasirjalal.com](https://www.yasirjalal.com/?utm_source=github)** · [LinkedIn](https://linkedin.com/in/yasir-jalal) · [yasir11.work@gmail.com](mailto:yasir11.work@gmail.com)
 
 ## About
 
@@ -92,4 +92,4 @@ An autonomous multi-agent marketing team for small businesses. A business resear
 
 ---
 
-<sub>Reach me on [LinkedIn](https://linkedin.com/in/yasir-jalal) or by [email](mailto:yasir11.work@gmail.com).</sub>
+<sub>Portfolio with live demos: [yasirjalal.com](https://www.yasirjalal.com/?utm_source=github) · Reach me on [LinkedIn](https://linkedin.com/in/yasir-jalal) or by [email](mailto:yasir11.work@gmail.com).</sub>
