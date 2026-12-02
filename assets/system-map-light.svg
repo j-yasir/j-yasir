@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 472" width="960" height="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">How it fits together: agents design a workflow, the runtime executes it, and nodes connect it to business systems</title>
-<desc id="d">Multi-agent systems: a plain-language business requirement goes to a workflow generation agent inside an agent harness (tools, state, retries, approvals). The agent decomposes intent, retrieves knowledge, finds or generates nodes, resolves dependencies and wires data and control flow, drawing on a knowledge graph with an ontology and on memory and context. It emits workflow JSON. AI systems architecture: a compiler turns the JSON into a state machine; triggers and REST API calls start runs; the executor handles branching, loops, parallel steps and subflows, saves every step to a checkpoint store and resumes from it after failure, runs AI-generated code in a sandbox, and sits on a security layer (RBAC, credential vault, tenant isolation). Automation and integrations: the executor calls the node library (integrations, AI steps, data, control flow), which makes API calls to external business APIs, AI models and databases, for use cases such as go-to-market automations, business processes and chatbots.</desc>
+<title id="t">How it fits together: agents design a workflow, the engine executes it, and nodes connect it to business systems</title>
+<desc id="d">AI agents and assistants: a plain-language business requirement goes to a workflow builder agent inside an agent harness (tools, state, retries, approvals). The agent decomposes intent, retrieves knowledge, finds or generates nodes, resolves dependencies and wires data and control flow, drawing on a knowledge graph with an ontology and on memory and context. It emits workflow JSON. AI implementation and architecture: a compiler turns the JSON into a state machine; triggers and REST API calls start runs; the executor handles branching, loops, parallel steps and subflows, saves every step to a checkpoint store and resumes from it after failure, runs AI-generated code in a sandbox, and sits on a security layer (RBAC, credential vault, tenant isolation). Business and GTM automation: the executor calls the node library (integrations, AI steps, data, control flow), which makes API calls to external business APIs, AI models and databases, for use cases such as go-to-market automations, business processes and chatbots.</desc>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6e7781"/></marker></defs>
 <rect x="16" y="16" width="276" height="440" rx="12" fill="#f9f5ff" stroke="#8250df" stroke-width="1.25" stroke-opacity="0.35"/>
-<text x="32" y="42" font-size="12" font-weight="700" text-anchor="start" fill="#8250df" letter-spacing="1.2">MULTI-AGENT SYSTEMS</text>
+<text x="32" y="42" font-size="12" font-weight="700" text-anchor="start" fill="#8250df" letter-spacing="1.2">AI AGENTS &amp; ASSISTANTS</text>
 <text x="32" y="61" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Agents design the workflow</text>
 <rect x="340" y="16" width="276" height="440" rx="12" fill="#f1f8ff" stroke="#0969da" stroke-width="1.25" stroke-opacity="0.35"/>
-<text x="356" y="42" font-size="12" font-weight="700" text-anchor="start" fill="#0969da" letter-spacing="1.2">AI SYSTEMS ARCHITECTURE</text>
-<text x="356" y="61" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">An n8n-style runtime executes it</text>
+<text x="356" y="42" font-size="11.5" font-weight="700" text-anchor="start" fill="#0969da" letter-spacing="0.3">AI IMPLEMENTATION &amp; ARCHITECTURE</text>
+<text x="356" y="61" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">An n8n-style engine executes it</text>
 <rect x="664" y="16" width="276" height="440" rx="12" fill="#f0faf3" stroke="#1a7f37" stroke-width="1.25" stroke-opacity="0.35"/>
-<text x="680" y="42" font-size="12" font-weight="700" text-anchor="start" fill="#1a7f37" letter-spacing="1.2">AUTOMATION &amp; INTEGRATIONS</text>
+<text x="680" y="42" font-size="12" font-weight="700" text-anchor="start" fill="#1a7f37" letter-spacing="1.2">BUSINESS &amp; GTM AUTOMATION</text>
 <text x="680" y="61" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Nodes connect it to business systems</text>
 <rect x="64" y="80" width="180" height="28" rx="14" fill="#ffffff" stroke="#6e7781" stroke-width="1.25" stroke-dasharray="4 3"/>
 <text x="154" y="99" font-size="13" font-weight="500" text-anchor="middle" fill="#1f2328">Business requirement</text>
@@ -20,7 +20,7 @@
 <text x="48" y="140" font-size="10.5" font-weight="700" text-anchor="start" fill="#8250df" letter-spacing="0.8">AGENT HARNESS</text>
 <text x="154" y="314" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">tools · state · retries · approvals</text>
 <rect x="40" y="152" width="228" height="140" rx="8" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
-<text x="154" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">Workflow generation agent</text>
+<text x="154" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">Workflow builder agent</text>
 <circle cx="60" cy="194" r="7" fill="#8250df"/>
 <text x="60" y="197.5" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
 <text x="74" y="198" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">Decompose intent</text>
